@@ -1,0 +1,9 @@
+{
+  "name": "balanced-brackets-wrong",
+  "version": "1.0.0",
+  "description": "Failing Solution for Balanced Brackets Validator",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'Run tests using your preferred framework'"
+  }
+}
